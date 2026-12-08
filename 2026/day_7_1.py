@@ -52,3 +52,6 @@ m.optimize()
 
 print(nodes['SHOVEL'])
 print(nodes['X'])
+
+for n in nodes:
+    print(nodes[n])
